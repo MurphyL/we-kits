@@ -2,7 +2,7 @@ import {makeStyles} from '@griffel/react';
 
 const useClasses = makeStyles({
     layout: { display: 'grid', gridTemplateRows: '1fr 50px 1fr', height: '100%'},
-    source: { color: 'red' },
+    source: {  },
     result: { paddingLeft: '5px' },
 });
 

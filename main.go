@@ -16,7 +16,7 @@ import (
 var assets embed.FS
 
 func main() {
-	cryptoKit := &dsa.CryptoKit{}
+	cryptoKit := &dsa.Codec{}
 
 	err := wails.Run(&options.App{
 		Title:                    "开发者工具箱",
@@ -28,11 +28,12 @@ func main() {
 		CSSDragProperty:          "--wails-draggable",
 		CSSDragValue:             "drag",
 		EnableDefaultContextMenu: false,
-		// BackgroundColour:         &options.RGBA{R: 27, G: 38, B: 54, A: 1},
+		BackgroundColour:         &options.RGBA{R: 27, G: 38, B: 54, A: 1},
 		AssetServer: &assetserver.Options{
 			Assets: assets,
 		},
 		OnStartup: func(ctx context.Context) {
+
 		},
 		Bind: []interface{}{
 			cryptoKit,
