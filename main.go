@@ -9,6 +9,7 @@ import (
 	"github.com/wailsapp/wails/v2/pkg/options"
 	"github.com/wailsapp/wails/v2/pkg/options/assetserver"
 
+	"murph-kits/internal/drm"
 	"murph-kits/internal/dsa"
 )
 
@@ -17,6 +18,7 @@ var assets embed.FS
 
 func main() {
 	cryptoKit := &dsa.Codec{}
+	drmInst := drm.NewRuntime()
 
 	err := wails.Run(&options.App{
 		Title:                    "开发者工具箱",
@@ -28,7 +30,7 @@ func main() {
 		CSSDragProperty:          "--wails-draggable",
 		CSSDragValue:             "drag",
 		EnableDefaultContextMenu: false,
-		BackgroundColour:         &options.RGBA{R: 27, G: 38, B: 54, A: 1},
+		// BackgroundColour:         &options.RGBA{R: 27, G: 38, B: 54, A: 1},
 		AssetServer: &assetserver.Options{
 			Assets: assets,
 		},
@@ -37,6 +39,7 @@ func main() {
 		},
 		Bind: []interface{}{
 			cryptoKit,
+			drmInst,
 		},
 	})
 

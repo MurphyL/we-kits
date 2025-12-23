@@ -1,0 +1,246 @@
+{
+  "100": {
+    "code": "100",
+    "phrase": "Continue"
+  },
+  "101": {
+    "code": "101",
+    "phrase": "Switching"
+  },
+  "102": {
+    "code": "102",
+    "phrase": "Processing"
+  },
+  "103": {
+    "code": "103",
+    "phrase": "Early"
+  },
+  "200": {
+    "code": "200",
+    "phrase": "OK"
+  },
+  "201": {
+    "code": "201",
+    "phrase": "Created"
+  },
+  "202": {
+    "code": "202",
+    "phrase": "Accepted"
+  },
+  "203": {
+    "code": "203",
+    "phrase": "Non-Authoritative"
+  },
+  "204": {
+    "code": "204",
+    "phrase": "No"
+  },
+  "205": {
+    "code": "205",
+    "phrase": "Reset"
+  },
+  "206": {
+    "code": "206",
+    "phrase": "Partial"
+  },
+  "207": {
+    "code": "207",
+    "phrase": "Multi-Status"
+  },
+  "208": {
+    "code": "208",
+    "phrase": "Already"
+  },
+  "226": {
+    "code": "226",
+    "phrase": "IM"
+  },
+  "300": {
+    "code": "300",
+    "phrase": "Multiple"
+  },
+  "301": {
+    "code": "301",
+    "phrase": "Moved"
+  },
+  "302": {
+    "code": "302",
+    "phrase": "Found"
+  },
+  "303": {
+    "code": "303",
+    "phrase": "See"
+  },
+  "304": {
+    "code": "304",
+    "phrase": "Not"
+  },
+  "307": {
+    "code": "307",
+    "phrase": "Temporary"
+  },
+  "308": {
+    "code": "308",
+    "phrase": "Permanent"
+  },
+  "400": {
+    "code": "400",
+    "phrase": "Bad"
+  },
+  "401": {
+    "code": "401",
+    "phrase": "Unauthorized"
+  },
+  "402": {
+    "code": "402",
+    "phrase": "Payment"
+  },
+  "403": {
+    "code": "403",
+    "phrase": "Forbidden"
+  },
+  "404": {
+    "code": "404",
+    "phrase": "Not"
+  },
+  "405": {
+    "code": "405",
+    "phrase": "Method"
+  },
+  "406": {
+    "code": "406",
+    "phrase": "Not"
+  },
+  "407": {
+    "code": "407",
+    "phrase": "Proxy"
+  },
+  "408": {
+    "code": "408",
+    "phrase": "Request"
+  },
+  "409": {
+    "code": "409",
+    "phrase": "Conflict"
+  },
+  "410": {
+    "code": "410",
+    "phrase": "Gone"
+  },
+  "411": {
+    "code": "411",
+    "phrase": "Length"
+  },
+  "412": {
+    "code": "412",
+    "phrase": "Precondition"
+  },
+  "413": {
+    "code": "413",
+    "phrase": "Content"
+  },
+  "414": {
+    "code": "414",
+    "phrase": "URI"
+  },
+  "415": {
+    "code": "415",
+    "phrase": "Unsupported"
+  },
+  "416": {
+    "code": "416",
+    "phrase": "Range"
+  },
+  "417": {
+    "code": "417",
+    "phrase": "Expectation"
+  },
+  "418": {
+    "code": "418",
+    "phrase": "I'm"
+  },
+  "421": {
+    "code": "421",
+    "phrase": "Misdirected"
+  },
+  "422": {
+    "code": "422",
+    "phrase": "Unprocessable"
+  },
+  "423": {
+    "code": "423",
+    "phrase": "Locked"
+  },
+  "424": {
+    "code": "424",
+    "phrase": "Failed"
+  },
+  "425": {
+    "code": "425",
+    "phrase": "Too"
+  },
+  "426": {
+    "code": "426",
+    "phrase": "Upgrade"
+  },
+  "428": {
+    "code": "428",
+    "phrase": "Precondition"
+  },
+  "429": {
+    "code": "429",
+    "phrase": "Too"
+  },
+  "431": {
+    "code": "431",
+    "phrase": "Request"
+  },
+  "451": {
+    "code": "451",
+    "phrase": "Unavailable"
+  },
+  "500": {
+    "code": "500",
+    "phrase": "Internal"
+  },
+  "501": {
+    "code": "501",
+    "phrase": "Not"
+  },
+  "502": {
+    "code": "502",
+    "phrase": "Bad"
+  },
+  "503": {
+    "code": "503",
+    "phrase": "Service"
+  },
+  "504": {
+    "code": "504",
+    "phrase": "Gateway"
+  },
+  "505": {
+    "code": "505",
+    "phrase": "HTTP"
+  },
+  "506": {
+    "code": "506",
+    "phrase": "Variant"
+  },
+  "507": {
+    "code": "507",
+    "phrase": "Insufficient"
+  },
+  "508": {
+    "code": "508",
+    "phrase": "Loop"
+  },
+  "510": {
+    "code": "510",
+    "phrase": "Not"
+  },
+  "511": {
+    "code": "511",
+    "phrase": "Network"
+  }
+}
