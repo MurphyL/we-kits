@@ -5,6 +5,8 @@ import RootLayout from "./components/layouts/root-layout/index.jsx";
 import JSONView from "./components/json_view.jsx";
 
 import Codec from "./views/dsa/codec.jsx";
+import ApplyExecution from "./views/drm/apply_execution.jsx";
+
 import Search from "./views/misc/search.jsx";
 
 import JSONDiff from "./views/diff/json_diff.jsx";
@@ -25,6 +27,7 @@ export default createHashRouter([
       { path: "/codec", Component: Codec },
       { path: "/search", Component: Search },
       { path: "/dsa", Component: JSONView },
+      { path: "/drm/execute", Component: ApplyExecution },
       { path: "/http/status", Component: HttpStatus },
       { path: "/diff/json", Component: JSONDiff },
       { path: "/diff/text", Component: TextDiff },

@@ -143,8 +143,8 @@ export default function RootLayout(props) {
           <NavItem icon={<Search />} value="4">
             Profile Search
           </NavItem>
-          <NavItem icon={<PerformanceReviews />} value="5">
-            Performance Reviews
+          <NavItem icon={<PerformanceReviews />} value="/drm/execute">
+            运行
           </NavItem>
           <NavSectionHeader>Employee Management</NavSectionHeader>
           <NavCategory value="6">
@@ -185,7 +185,7 @@ export default function RootLayout(props) {
             </NavSubItemGroup>
           </NavCategory>
           <NavDivider />
-          <NavItem target="_blank" icon={<Analytics />} value="19">
+          <NavItem icon={<Analytics />} value="19">
             Workforce Data
           </NavItem>
           <NavItem icon={<Reports />} value="20">
